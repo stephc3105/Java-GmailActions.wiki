@@ -28,7 +28,7 @@
 
 `MoveEmailMap`: *WebElements used for moving an email*
 
-`SearchEmailMap`: *WebElements used for searching the email inbox for text
+`SearchEmailMap`: *WebElements used for searching the email inbox for text*
 
 **scripts**
 
