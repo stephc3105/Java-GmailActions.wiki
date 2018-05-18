@@ -18,3 +18,5 @@ import org.junit.runners.Suite;
 public class JunitTestSuite {   
 }
 ```
+
+I would also add properties into the `webdriver.properties` file such as the browser being tested and the `baseURL`.
